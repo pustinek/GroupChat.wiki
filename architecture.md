@@ -5,3 +5,5 @@ Redis is used by servers to subscribe to events that happen on other server. For
 ![redis_communication image](https://storage.googleapis.com/github_images/GroupChat/redis_communication.png)
 
 
+
+
